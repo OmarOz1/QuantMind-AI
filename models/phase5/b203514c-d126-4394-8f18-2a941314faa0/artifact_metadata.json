@@ -1,0 +1,49 @@
+{
+  "artifact_sha256": "6114fb7480ad78d50838fc15fa6caa056987445c134cf6cf3b7e8219a697aeb7",
+  "candidate": {
+    "family": "elastic_net",
+    "params": {
+      "alpha": 0.001,
+      "l1_ratio": 0.2
+    }
+  },
+  "excluded_from_all_modeling": "2021-09 onward",
+  "feature_columns": [
+    "rate_lag_0",
+    "rate_lag_1",
+    "rate_lag_2",
+    "rate_lag_3",
+    "rate_lag_6",
+    "rate_lag_12",
+    "change_lag_0",
+    "change_lag_1",
+    "change_lag_2",
+    "change_lag_3",
+    "change_lag_5",
+    "change_lag_11",
+    "mean_3",
+    "std_3",
+    "mean_6",
+    "std_6",
+    "mean_12",
+    "std_12"
+  ],
+  "feature_matrix_sha256": "0fe60a3df91c361b1dd2ec3165b4847aff6d1aba1fb55a7f041d33c9c0dc2959",
+  "feature_version": "treasury_level_lags_v1",
+  "numpy": "1.26.0",
+  "processed_data_sha256": "79a180bfb13cf8db7a61af048410153dd0dfc5a226498439f8cd9727c675b968",
+  "promotion_status": "research artifact only; pending independent reviews and explicit human approval",
+  "python": "3.12.0",
+  "raw_data_sha256": "03a71c3244e2de95adcee1350e170158fabe9f49275f6dcd25ca78f416cc6dc5",
+  "scipy": "1.13.1",
+  "seed": 20261203,
+  "series": "Treasury Bills",
+  "sklearn": "1.5.2",
+  "statsmodels": "0.14.2",
+  "target": "next month's avg_interest_rate_amt in percentage points",
+  "training_label_end": "2021-08-31",
+  "training_observation_range": [
+    "2002-02-28",
+    "2021-08-31"
+  ]
+}

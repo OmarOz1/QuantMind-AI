@@ -1,0 +1,183 @@
+{
+  "dataset": "Average Interest Rates on U.S. Treasury Securities",
+  "unit": "percentage points",
+  "per_security_description": {
+    "Domestic Series": {
+      "count": 310,
+      "mean_percent": 7.864025806451613,
+      "median_percent": 7.941,
+      "sample_stddev_percent": 0.15681357630558915,
+      "min_percent": 7.577,
+      "max_percent": 8.044
+    },
+    "Federal Financing Bank": {
+      "count": 288,
+      "mean_percent": 3.968729166666667,
+      "median_percent": 3.516,
+      "sample_stddev_percent": 1.667666237292993,
+      "min_percent": 2.383,
+      "max_percent": 8.917
+    },
+    "Foreign Series": {
+      "count": 303,
+      "mean_percent": 6.06457095709571,
+      "median_percent": 7.312,
+      "sample_stddev_percent": 2.555660821105023,
+      "min_percent": 0.0,
+      "max_percent": 8.087
+    },
+    "Government Account Series": {
+      "count": 310,
+      "mean_percent": 3.8888709677419353,
+      "median_percent": 3.511,
+      "sample_stddev_percent": 1.2682448959025536,
+      "min_percent": 2.04,
+      "max_percent": 6.65
+    },
+    "Government Account Series Inflation Securities": {
+      "count": 193,
+      "mean_percent": 1.2807253886010364,
+      "median_percent": 1.28,
+      "sample_stddev_percent": 0.18059742358113828,
+      "min_percent": 0.988,
+      "max_percent": 1.811
+    },
+    "Hope Bonds": {
+      "count": 103,
+      "mean_percent": 0.1286990291262136,
+      "median_percent": 0.062,
+      "sample_stddev_percent": 0.2531568077551415,
+      "min_percent": 0.0,
+      "max_percent": 1.597
+    },
+    "R.E.A. Series": {
+      "count": 132,
+      "mean_percent": 4.393939393939394,
+      "median_percent": 5.0,
+      "sample_stddev_percent": 1.6380847863560766,
+      "min_percent": 0.0,
+      "max_percent": 5.0
+    },
+    "Special Purpose Vehicle": {
+      "count": 78,
+      "mean_percent": 2.33024358974359,
+      "median_percent": 2.9314999999999998,
+      "sample_stddev_percent": 1.6108363011939137,
+      "min_percent": 0.0,
+      "max_percent": 4.172
+    },
+    "State and Local Government Series": {
+      "count": 310,
+      "mean_percent": 2.861638709677419,
+      "median_percent": 3.2430000000000003,
+      "sample_stddev_percent": 1.3769107013175765,
+      "min_percent": 0.724,
+      "max_percent": 5.576
+    },
+    "Total Interest-bearing Debt": {
+      "count": 310,
+      "mean_percent": 3.3513451612903227,
+      "median_percent": 3.028,
+      "sample_stddev_percent": 1.2323590344794988,
+      "min_percent": 1.556,
+      "max_percent": 6.594
+    },
+    "Total Marketable": {
+      "count": 308,
+      "mean_percent": 3.0199415584415585,
+      "median_percent": 2.5075000000000003,
+      "sample_stddev_percent": 1.1837008532262312,
+      "min_percent": 1.424,
+      "max_percent": 6.62
+    },
+    "Total Non-marketable": {
+      "count": 310,
+      "mean_percent": 3.858883870967742,
+      "median_percent": 3.467,
+      "sample_stddev_percent": 1.2490198510881048,
+      "min_percent": 2.021,
+      "max_percent": 6.567
+    },
+    "TotalMarketable": {
+      "count": 1,
+      "mean_percent": 4.145,
+      "median_percent": 4.145,
+      "sample_stddev_percent": null,
+      "min_percent": 4.145,
+      "max_percent": 4.145
+    },
+    "Treasury Bills": {
+      "count": 310,
+      "mean_percent": 1.9222225806451614,
+      "median_percent": 1.286,
+      "sample_stddev_percent": 1.8480802211201721,
+      "min_percent": 0.045,
+      "max_percent": 6.059
+    },
+    "Treasury Bonds": {
+      "count": 310,
+      "mean_percent": 5.466932258064516,
+      "median_percent": 5.0685,
+      "sample_stddev_percent": 1.896430975605062,
+      "min_percent": 2.997,
+      "max_percent": 8.45
+    },
+    "Treasury Floating Rate Notes (FRN)": {
+      "count": 154,
+      "mean_percent": 2.064,
+      "median_percent": 1.66,
+      "sample_stddev_percent": 1.901437773855126,
+      "min_percent": 0.076,
+      "max_percent": 5.543
+    },
+    "Treasury Inflation-Indexed Bonds": {
+      "count": 45,
+      "mean_percent": 3.8080444444444446,
+      "median_percent": 3.817,
+      "sample_stddev_percent": 0.07669922233680543,
+      "min_percent": 3.533,
+      "max_percent": 3.866
+    },
+    "Treasury Inflation-Indexed Notes": {
+      "count": 45,
+      "mean_percent": 3.4921333333333333,
+      "median_percent": 3.565,
+      "sample_stddev_percent": 0.29025910055422105,
+      "min_percent": 2.923,
+      "max_percent": 3.772
+    },
+    "Treasury Inflation-Protected Securities (TIPS)": {
+      "count": 265,
+      "mean_percent": 1.3598867924528302,
+      "median_percent": 0.937,
+      "sample_stddev_percent": 0.7901745410460427,
+      "min_percent": 0.419,
+      "max_percent": 2.915
+    },
+    "Treasury Notes": {
+      "count": 310,
+      "mean_percent": 2.8589129032258063,
+      "median_percent": 2.4265,
+      "sample_stddev_percent": 1.1819519244084775,
+      "min_percent": 1.396,
+      "max_percent": 6.096
+    },
+    "United States Savings Inflation Securities": {
+      "count": 308,
+      "mean_percent": 3.6246915584415587,
+      "median_percent": 3.3434999999999997,
+      "sample_stddev_percent": 1.8132858594653456,
+      "min_percent": 0.0,
+      "max_percent": 10.251
+    },
+    "United States Savings Securities": {
+      "count": 310,
+      "mean_percent": 3.837274193548387,
+      "median_percent": 3.195,
+      "sample_stddev_percent": 1.4048845622728063,
+      "min_percent": 1.678,
+      "max_percent": 6.264
+    }
+  },
+  "descriptive_only": true
+}

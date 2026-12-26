@@ -1,0 +1,28 @@
+{
+  "status": "research_only",
+  "source_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+  "source_sha256": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89",
+  "source_coverage": {
+    "start": "1926-07-01",
+    "end": "2026-09-30"
+  },
+  "return_unit": "decimal",
+  "market_return_formula": "(Mkt-RF + RF) / 100",
+  "treasury_bill_return_formula": "RF / 100",
+  "annualized_volatility_sessions": 252,
+  "start": "2001-01-02",
+  "end": "2026-09-30",
+  "sessions": 6474,
+  "us_market": {
+    "growth_of_one": 10.059992306899181,
+    "annualized_return": 0.09381085303287641,
+    "annualized_volatility": 0.19287550328121789,
+    "max_drawdown": -0.5456553593385383
+  },
+  "treasury_bills": {
+    "growth_of_one": 1.583064450911994,
+    "annualized_return": 0.01800237506920188,
+    "annualized_volatility": 0.001285097247441098,
+    "max_drawdown": 0.0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "dataset": "Average Interest Rates on U.S. Treasury Securities",
+  "row_count": 5041,
+  "distinct_record_dates": 310,
+  "missing_month_count": 0,
+  "date_start": "2001-01-31",
+  "date_end": "2026-10-31",
+  "missing_rate_count": 28,
+  "security_descriptions": [
+    "Domestic Series",
+    "Federal Financing Bank",
+    "Foreign Series",
+    "Government Account Series",
+    "Government Account Series Inflation Securities",
+    "Hope Bonds",
+    "R.E.A. Series",
+    "Special Purpose Vehicle",
+    "State and Local Government Series",
+    "Total Interest-bearing Debt",
+    "Total Marketable",
+    "Total Non-marketable",
+    "TotalMarketable",
+    "Treasury Bills",
+    "Treasury Bonds",
+    "Treasury Floating Rate Notes (FRN)",
+    "Treasury Inflation-Indexed Bonds",
+    "Treasury Inflation-Indexed Notes",
+    "Treasury Inflation-Protected Securities (TIPS)",
+    "Treasury Notes",
+    "United States Savings Inflation Securities",
+    "United States Savings Securities"
+  ],
+  "errors": [],
+  "passed": true,
+  "date_policy": "record_date is Treasury's published record date; point-in-time availability timestamp not established",
+  "limitations": [
+    "Monthly average debt interest rates, not daily market yields, security prices, returns, or factor returns.",
+    "Rates are calculated from aggregate interest payments divided by total unmatured interest-bearing debt.",
+    "Total Marketable, Total Nonmarketable, and Total Interest-bearing Debt rates exclude TIPS and FRNs.",
+    "Mix of debt types and legacy coupons can make these averages lag current market rates.",
+    "Per-description record coverage is not assumed complete; missing values remain null."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "dataset": "Average Interest Rates on U.S. Treasury Securities",
+  "publisher": "U.S. Department of the Treasury, Bureau of the Fiscal Service / Office of Accounting",
+  "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/avg_interest_rates",
+  "download_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/avg_interest_rates?format=csv&page%5Bsize%5D=10000&sort=record_date",
+  "dataset_page": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/",
+  "license": "Treasury Fiscal Data states that site data may be copied, adapted, redistributed, and otherwise used for non-commercial and commercial purposes.",
+  "license_url": "https://fiscaldata.treasury.gov/about-us/",
+  "rights_status": "documented_permitted",
+  "original_format": "CSV preserved byte-for-byte as original.csv",
+  "raw_file": "D:\\QuantMind-AI\\data\\raw\\treasury_fiscaldata\\average_interest_rates\\2026-12-03\\original.csv",
+  "raw_sha256": "03a71c3244e2de95adcee1350e170158fabe9f49275f6dcd25ca78f416cc6dc5",
+  "raw_byte_count": 507744,
+  "acquired_at_utc": "2026-12-03T14:39:58+00:00",
+  "row_count": 5041,
+  "date_start": "2001-01-31",
+  "date_end": "2026-10-31",
+  "frequency": "monthly",
+  "units": "percentage points as reported; no conversion to decimal fraction",
+  "api_key_required": false,
+  "known_limitations": [
+    "Monthly average debt interest rates, not daily market yields, security prices, returns, or factor returns.",
+    "Rates are calculated from aggregate interest payments divided by total unmatured interest-bearing debt.",
+    "Total Marketable, Total Nonmarketable, and Total Interest-bearing Debt rates exclude TIPS and FRNs.",
+    "Mix of debt types and legacy coupons can make these averages lag current market rates.",
+    "Per-description record coverage is not assumed complete; missing values remain null."
+  ]
+}

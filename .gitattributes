@@ -1,0 +1,9 @@
+* text=auto
+
+# Manifests record SHA-256 hashes of these files, so Git must never convert their line endings
+data/** -text
+models/** -text
+reports/** -text
+
+*.sqlite3 binary
+*.joblib binary

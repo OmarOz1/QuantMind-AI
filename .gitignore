@@ -1,0 +1,29 @@
+# Market data: keep local. Price files from providers such as Alpaca are not ours to redistribute.
+/data/downloads/
+/data/raw/*
+/data/processed/*
+
+# Exception: U.S. Treasury Fiscal Data is free to redistribute, and Phases 4-5 need this exact snapshot
+!/data/raw/treasury_fiscaldata/
+!/data/processed/treasury_fiscaldata/
+
+# Generated outputs. Real-data dashboards embed price-derived curves, so only the synthetic demo is shared.
+/reports/generated/
+/reports/data_quality/
+/reports/backtests/*
+!/reports/backtests/demo/
+/reports/backtests/demo/*.json
+
+# Paper accounts are personal state
+/reports/paper/
+
+# Local tool state
+/.ruflo/
+/.claude-flow/
+/.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
